@@ -26,7 +26,7 @@ Expected a value after ':'
 ```
 ## II. Tokens
 | Token | Code |
-| :--- | :---: |
+| :---: | :---: |
 | `[+]` | Success |
 | `[-]` | Failure |
 | `[!]` | Error |
@@ -76,19 +76,19 @@ Connecting to target node
 ```
 
 ## V. Colors
-- Line 1 < WHITE		`(\e[0;37m)`
+- Line 1 < WHITE		`\e[0;37m`
 - Line 2 < by first token
-- Line 3 < GRAY			`(\e[0;90m)`
-- RESET 				    `(\e[0m)`
+- Line 3 < GRAY			`\e[0;90m`
+- RESET 				    `\e[0m`
 
 | TOKEN | COLOR | ANSI |
 | :--- | :---: | ---: |
-| [+] | GREEN 	| (\e[0;32m) |
-| [-] | RED 		| (\e[0;31m) |
-| [!] | BOLD RED | (\e[1;31m) |
-| [?] | YELLOW 	| (\e[0;33m) |
-| [#] | CYAN 		| (\e[0;36m) |
-| [@] | BLUE 		| (\e[0;34m) |
-| [~] | PURPLE 	| (\e[0;35m) |
+| [+] | GREEN 	| `\e[0;32m` |
+| [-] | RED 		| `\e[0;31m` |
+| [!] | BOLD RED | `\e[1;31m` |
+| [?] | YELLOW 	| `\e[0;33m` |
+| [#] | CYAN 		| `\e[0;36m` |
+| [@] | BLUE 		| `\e[0;34m` |
+| [~] | PURPLE 	| `\e[0;35m` |
 
 

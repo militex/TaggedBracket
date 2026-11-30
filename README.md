@@ -14,9 +14,9 @@ Every message consists of exactly three lines:
 <description/details>
 ```
 
-- Line 1 <utility_name> - name of the tool or module
-- Line 2 <tags> - Space-separated bracket tokens and tags
-- Line 3 <details> - human-readable summary of the event
+- Line 1 `<utility_name>` - name of the tool or module
+- Line 2 `<tags>` - Space-separated bracket tokens and tags
+- Line 3 `<details>` - human-readable summary of the event
 
 Example:
 ```

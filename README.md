@@ -81,6 +81,8 @@ Connecting to target node
 - Line 3 < GRAY			`\e[0;90m`
 - RESET 				    `\e[0m`
 
+---
+
 | TOKEN | COLOR | ANSI |
 | :--- | :---: | ---: |
 | [+] | GREEN 	| `\e[0;32m` |
